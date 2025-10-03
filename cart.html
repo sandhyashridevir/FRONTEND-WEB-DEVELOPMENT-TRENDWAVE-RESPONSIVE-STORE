@@ -1,0 +1,37 @@
+<!--cart.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TrendWave — Cart</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 dark:text-gray-100">
+  <header class="bg-white dark:bg-gray-800 p-4 shadow">
+    <div class="max-w-4xl mx-auto flex justify-between items-center">
+      <a href="index.html" class="font-bold text-xl">TrendWave</a>
+      <a href="index.html" class="px-3 py-2 bg-white dark:bg-gray-700 rounded">← Continue Shopping</a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto p-6">
+    <h2 class="text-2xl font-bold mb-4">Your Cart</h2>
+    <div id="cart-container" class="space-y-4"></div>
+
+    <div class="mt-6 flex justify-between items-center">
+      <button id="clear-cart" class="px-4 py-2 bg-red-600 text-white rounded">Clear Cart</button>
+      <div>
+        <p class="text-lg">Subtotal: <span id="cart-subtotal">₹0</span></p>
+        <a id="checkout-btn" href="#" class="mt-2 inline-block px-4 py-2 bg-green-600 text-white rounded">Proceed to Checkout</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="fixed bottom-6 right-6 bg-green-600 text-white px-4 py-2 rounded hidden"></div>
+
+  <script src="utils.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>

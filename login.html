@@ -1,0 +1,38 @@
+<!--login.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    <form onsubmit="return loginUser(event)">
+      <label for="username">Username:</label>
+      <input type="text" id="username" required>
+      
+      <label for="password">Password:</label>
+      <input type="password" id="password" required>
+      
+      <button type="submit">Login</button>
+    </form>
+    <p id="login-message"></p>
+  </div>
+  <script>
+    function loginUser(event) {
+      event.preventDefault();
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+
+      if(user === "user" && pass === "1234") {
+        document.getElementById("login-message").innerText = "Login Successful ✅";
+      } else {
+        document.getElementById("login-message").innerText = "Invalid Credentials ❌";
+      }
+    }
+  </script>
+</body>
+</html>

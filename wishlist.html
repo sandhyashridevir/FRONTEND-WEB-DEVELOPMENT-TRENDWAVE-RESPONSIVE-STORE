@@ -1,0 +1,29 @@
+<!--wishlist.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TrendWave — Wishlist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 dark:text-gray-100">
+  <header class="bg-white dark:bg-gray-800 p-4 shadow">
+    <div class="max-w-6xl mx-auto flex justify-between">
+      <a href="index.html" class="font-bold text-xl">TrendWave</a>
+      <a href="cart.html" class="px-3 py-2 bg-white dark:bg-gray-700 rounded">🛒 Cart</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6">
+    <h2 class="text-2xl font-bold mb-4">Wishlist</h2>
+    <div id="wishlist-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+  </main>
+
+  <div id="toast" class="fixed bottom-6 right-6 bg-green-600 text-white px-4 py-2 rounded hidden"></div>
+
+  <script src="utils.js"></script>
+  <script src="wishlist.js"></script>
+</body>
+</html>
